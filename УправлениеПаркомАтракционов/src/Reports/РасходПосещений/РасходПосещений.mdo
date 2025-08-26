@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80b18a27-8327-4cf5-b64a-01a82e284623">
+  <producedTypes>
+    <objectType typeId="9923e8ca-b605-43b9-8157-6b598fa2705d" valueTypeId="628e91ba-6162-4379-a4af-042814a070e5"/>
+    <managerType typeId="62fc337b-aa1b-479f-86b1-b590699a0356" valueTypeId="35301a26-240a-4306-a7ff-7df0cc3960c1"/>
+  </producedTypes>
+  <name>РасходПосещений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расход посещений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РасходПосещений.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="7c9aef4b-5d7a-406b-8dcf-b515bb063dee">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
